@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>아카데미 소환수로 소환당했다 — 세계관·인물</title>
+<style>
+@font-face{font-family:T;src:url(title.ttf)}
+:root{--bg:#0b0916;--pan:#151127;--line:#3a3058;--tx:#ece6f5;--dim:#a99fc0;--gold:#d9c28a;--wine:#a3264b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;line-height:1.7}
+h1,h2,h3,.logo{font-family:T,serif;font-weight:800;letter-spacing:.01em}
+a{color:inherit}
+nav{position:sticky;top:0;z-index:9;display:flex;justify-content:space-between;align-items:center;padding:14px 5vw;background:rgba(11,9,22,.86);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.logo{font-size:18px;text-decoration:none}.logo span{color:var(--gold)}
+nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}nav ul a{text-decoration:none;color:var(--dim);font-size:15px}nav ul a:hover{color:var(--tx)}
+.hero{position:relative;min-height:88vh;display:flex;align-items:center;padding:0 5vw;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:url(hero.jpg) right center/cover no-repeat;opacity:.9}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 22%,rgba(11,9,22,.75) 50%,rgba(11,9,22,.15) 80%),linear-gradient(0deg,var(--bg),transparent 30%)}
+.hero .in{position:relative;z-index:1;max-width:560px}
+.kick{color:var(--gold);letter-spacing:.3em;font-size:13px;margin:0 0 14px}
+.hero h1{font-size:clamp(38px,6vw,68px);line-height:1.18;margin:0 0 22px}
+.hero h1 em{font-style:normal;color:#f1a7c2}
+.hero p.lead{color:var(--dim);font-size:17px;margin:0 0 28px}
+.hero blockquote{margin:0 0 30px;padding:14px 18px;border-left:3px solid var(--wine);background:rgba(163,38,75,.12);font-size:16px}
+.btn{display:inline-block;padding:12px 24px;border:1px solid var(--gold);color:var(--gold);text-decoration:none;border-radius:2px;margin-right:10px}
+.btn:hover{background:var(--gold);color:var(--bg)}
+section{padding:90px 5vw;max-width:1280px;margin:0 auto}
+.sh{display:flex;align-items:end;gap:18px;margin-bottom:38px;border-bottom:1px solid var(--line);padding-bottom:16px}
+.sh h2{font-size:36px;margin:0}.sh p{margin:0;color:var(--dim)}
+.sh .num{font-family:T,serif;color:var(--gold);font-size:14px;letter-spacing:.2em}
+.grid{display:grid;gap:18px}
+.w4{grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.wc{background:var(--pan);border:1px solid var(--line);padding:24px;position:relative}
+.wc .no{font-family:T,serif;color:var(--gold);font-size:28px;opacity:.7}
+.wc h3{margin:6px 0 8px;font-size:20px}.wc p{margin:0;color:var(--dim);font-size:15px}
+.dc{background:linear-gradient(160deg,color-mix(in srgb,var(--c) 22%,var(--pan)),var(--pan) 60%);border:1px solid color-mix(in srgb,var(--c) 45%,var(--line));border-top:4px solid var(--c);padding:26px}
+.dc h3{font-size:28px;margin:0 0 4px;color:color-mix(in srgb,var(--c) 55%,#fff)}
+.dc .meta{color:var(--gold);font-size:14px;margin:0 0 10px}.dc p{margin:0 0 10px}
+.dc .who{color:var(--dim);font-size:14px;border-top:1px dashed var(--line);padding-top:10px;margin:0}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.tabs button{background:none;border:1px solid var(--line);color:var(--dim);padding:8px 18px;cursor:pointer;font:inherit;border-radius:99px}
+.tabs button.on,.tabs button:hover{border-color:var(--gold);color:var(--gold)}
+.w3{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+.ch{background:var(--pan);border:1px solid var(--line);overflow:hidden;transition:transform .2s,border-color .2s}
+.ch:hover{transform:translateY(-3px);border-color:var(--c)}
+.ch.hide{display:none}
+.ph{position:relative;aspect-ratio:3/2;overflow:hidden}.ph img{width:100%;height:100%;object-fit:cover;object-position:62% 20%;display:block}
+.ph .tag{position:absolute;left:12px;top:12px;background:color-mix(in srgb,var(--c) 80%,#000);color:#fff;font-size:12px;padding:3px 10px;border-radius:99px}
+.bd{padding:18px 20px 20px;border-top:3px solid var(--c)}
+.bd h3{margin:0;font-size:24px}.bd h3 small{font-family:system-ui,sans-serif;font-weight:400;font-size:13px;color:var(--dim);margin-left:8px}
+.role{color:var(--gold);font-size:13px;margin:2px 0 6px}.ln{margin:0 0 10px}
+.q{color:#e9b9cc;font-size:14px;margin:0 0 12px;font-style:italic}
+details{border-top:1px solid var(--line);padding-top:10px}
+summary{cursor:pointer;color:var(--dim);font-size:14px}summary:hover{color:var(--tx)}
+details p{font-size:14px;margin:8px 0 0;color:var(--dim)}details b{color:var(--tx);margin-right:6px}
+footer{text-align:center;padding:50px 5vw;color:var(--dim);font-size:14px;border-top:1px solid var(--line)}
+@media(max-width:720px){nav ul{gap:14px}.logo{font-size:15px}.hero{min-height:80vh}.hero::before{background-position:50% top}.hero::after{background:linear-gradient(0deg,var(--bg) 38%,rgba(11,9,22,.25) 70%)}.hero .in{padding-top:40vh}.sh{flex-wrap:wrap}}
+</style></head><body>
+<nav><a class="logo" href="#top">아카데미 <span>소환수</span>로 소환당했다</a>
+<ul><li><a href="#world">세계관</a></li><li><a href="#dorms">기숙사</a></li><li><a href="#people">인물</a></li></ul></nav>
+<header class="hero" id="top"><div class="in">
+<p class="kick">소환사 아카데미 · 1학기</p>
+<h1>61번째 마법진에서<br><em>당신</em>이 나왔다</h1>
+<p class="lead">두 달 동안 60번 실패했다. 내일 아침이 소환 시험이다.<br>몰락 귀족 로제타에게 소환된 소환수가 되어, 네 기숙사 학생과 교수진, 인물 21명이 사는 아카데미로.</p>
+<blockquote>"…제 부름에 응해주신 건가요?" — 로제타 벨모어</blockquote>
+<a class="btn" href="#world">세계관 보기</a><a class="btn" href="#people">인물 보기</a>
+</div></header>
+<section id="world"><div class="sh"><span class="num">01</span><h2>세계관</h2><p>소환사를 기르는 아카데미, 그리고 당신.</p></div>
+<div class="grid w4"><div class="wc"><span class="no">01</span><h3>소환된 그 밤</h3><p>두 달 동안 60번 실패한 몰락 귀족 로제타. 소환 시험 전날 밤, 61번째 마법진에서 마침내 나온 것이 바로 당신이다.</p></div>
+<div class="wc"><span class="no">02</span><h3>당신은 소환수</h3><p>모습·힘·등급은 당신이 정한다. 드래곤이든 고양이든, 하급이든 신화급이든. 사람이던 기억은 남아 있다.</p></div>
+<div class="wc"><span class="no">03</span><h3>말이 안 통한다</h3><p>사람들은 당신 말을 몸짓과 소리로만 짐작한다. 대신 다른 소환수들과는 말이 통해서, 다들 제 주인 이야기를 떠벌린다.</p></div>
+<div class="wc"><span class="no">04</span><h3>소환 시험</h3><p>다음 날 아침, 마델린 교수의 시험. 측정석으로 등급을 재고 주인과 함께 과제를 해낸다. 떨어지면 계약이 끊기고 소환이 풀린다.</p></div>
+<div class="wc"><span class="no">05</span><h3>등급과 측정석</h3><p>하급 → 중급 → 상급 → 영웅급 → 신화급. 측정석은 회색·초록·파랑·보라·금빛으로 빛난다. 정하지 않으면 무지갯빛으로 깜빡이다 &#x27;측정 불가&#x27;.</p></div>
+<div class="wc"><span class="no">06</span><h3>계약 대련</h3><p>이긴 주인이 원하고, 소환수 본인이 받아들여야만 계약이 넘어가는 옛 규칙. 세실리아가 그 틈을 노린다.</p></div>
+<div class="wc"><span class="no">07</span><h3>학기 행사</h3><p>7일차 기숙사 서열전 → 14일차 별빛 축제 → 21일차 학기말 실전 평가. 다가오면 인물들이 먼저 알려 준다.</p></div>
+<div class="wc"><span class="no">08</span><h3>엔딩 없음</h3><p>시험이 끝나도 아카데미 생활과 관계는 계속 이어진다.</p></div></div></section>
+<section id="dorms"><div class="sh"><span class="num">02</span><h2>네 기숙사</h2><p>학생은 넷 가운데 하나에 속하고, 학기마다 순위를 다툰다.</p></div>
+<div class="grid w4"><div class="dc" style="--c:#c8343f"><div class="crest"></div><h3>이그니스</h3>
+<p class="meta">진홍 · 불꽃 늑대 · 피로 맺는 계약</p><p>실전과 축제를 좋아하는 시끄러운 기숙사.</p>
+<p class="who">카야 · 테오 · 헤일리 · 카이</p></div>
+<div class="dc" style="--c:#4a6fd8"><div class="crest"></div><h3>셀레네</h3>
+<p class="meta">남색 · 은빛 부엉이 · 말로 맺는 계약</p><p>규칙과 품위를 따지는 기숙사. 로제타가 여기 있다.</p>
+<p class="who">로제타 · 이리스 · 율리안 · 마르그리트 · 에드윈</p></div>
+<div class="dc" style="--c:#6fbf5a"><div class="crest"></div><h3>실베른</h3>
+<p class="meta">연두 · 흰 사슴 · 마음으로 맺는 계약</p><p>온실과 동물이 많은 느긋한 기숙사.</p>
+<p class="who">미나 · 소피 · 노라 · 루시</p></div>
+<div class="dc" style="--c:#9a5ad8"><div class="crest"></div><h3>녹투르나</h3>
+<p class="meta">보라 · 검은 까마귀 · 사슬로 맺는 계약</p><p>서열과 비밀을 따지는 기숙사.</p>
+<p class="who">세실리아 · 엘리제 · 비비안 · 이자벨</p></div></div></section>
+<section id="people"><div class="sh"><span class="num">03</span><h2>인물</h2><p>학생 17명과 교수진 4명, 그리고 그들의 소환수.</p></div>
+<div class="tabs"><button class="on" data-f="all">전체</button><button data-f="se">셀레네</button><button data-f="no">녹투르나</button><button data-f="ig">이그니스</button><button data-f="si">실베른</button><button data-f="st">교수진</button></div>
+<div class="grid w3"><article class="ch" data-d="se" style="--c:#4a6fd8">
+<div class="ph"><img src="c01.jpg" alt="로제타"><span class="tag">셀레네</span></div>
+<div class="bd"><h3>로제타<small>20세</small></h3>
+<p class="role">셀레네 1학년</p><p class="ln">무시당해도 고개를 안 숙이는 꼿꼿한 몰락 귀족</p>
+<p class="q">&quot;도와주신 건 장부에 적어 두지요. 반드시 갚아요—약속이에요.&quot;</p>
+<details><summary>상세 기록</summary>
+<p><b>외형</b> 와인색 긴 머리 반묶음 · 회색 눈 · 빳빳하게 다린 셀레네 교복</p><p><b>소환수</b> 당신 — 이 이야기의 주인공</p></details></div></article>
+<article class="ch" data-d="no" style="--c:#9a5ad8">
+<div class="ph"><img src="c02.jpg" alt="세실리아"><span class="tag">녹투르나</span></div>
+<div class="bd"><h3>세실리아<small>20세</small></h3>
+<p class="role">녹투르나 1학년</p><p class="ln">남을 서열로만 보는 오만한 수석</p>
+<p class="q">&quot;흥. 빈 진 아가씨가 드디어 뭘 불렀네. 순위표에도 못 올라갈 걸로.&quot;</p>
+<details><summary>상세 기록</summary>
+<p><b>외형</b> 은백색 단발 · 붉은 눈 · 검은 장갑</p><p><b>소환수</b> 바르그 · 영웅급 새끼 흑룡</p><p><b>소환수 모습</b> 강아지만 한 흑룡, 흑요석 비늘, 콧김에 연기</p><p><b>소환수 힘</b> 작은 흑염 숨결, 날아올라 정찰</p></details></div></article>
+<article class="ch" data-d="se" style="--c:#4a6fd8">
+<div class="ph"><img src="c03.jpg" alt="이리스"><span class="tag">셀레네</span></div>
+<div class="bd"><h3>이리스<small>20세</small></h3>
+<p class="role">셀레네 1학년</p><p class="ln">규칙을 지키느라 늘 걱정이 많은 모범생</p>
+<p class="q">&quot;통금이 지났는데요… (규정 제12조…) 로제타, 제발 들어와.&quot;</p>
+<details><summary>상세 기록</summary>
+<p><b>외형</b> 밀색 땋은 머리 · 큰 초록 눈 · 단추를 끝까지 채운 교복</p><p><b>소환수</b> 세레 · 중급 은빛 여우</p><p><b>소환수 모습</b> 꼬리 두 개, 손바닥보다 조금 큼</p><p><b>소환수 힘</b> 눈속임 여우불(환영)</p></details></div></article>
+<article class="ch" data-d="ig" style="--c:#c8343f">
+<div class="ph"><img src="c04.jpg" alt="카야"><span class="tag">이그니스</span></div>
+<div class="bd"><h3>카야<small>20세</small></h3>
+<p class="role">이그니스 1학년</p><p class="ln">생각보다 주먹이 먼저 나가는 직진녀</p>
+<p class="q">&quot;너 소환수라며!! 한 판 붙자!!&quot;</p>
+<details><summary>상세 기록</summary>
+<p><b>외형</b> 짧은 주황 머리 · 주황 눈 · 소매를 걷어 올린 교복</p><p><b>소환수</b> 바란 · 상급 새끼 만티코어</p><p><b>소환수 모습</b> 사자 몸에 박쥐 날개, 전갈 꼬리를 단 새끼 만티코어, 갈기가 불꽃</p><p><b>소환수 힘</b> 포효로 불꽃 벽</p></details></div></article>
+<article class="ch" data-d="si" style="--c:#6fbf5a">
+<div class="ph"><img src="c05.jpg" alt="미나"><span class="tag">실베른</span></div>
+<div class="bd"><h3>미나<small>20세</small></h3>
+<p class="role">실베른 1학년</p><p class="ln">하급 털뭉치를 세상에서 제일 귀엽다고 자랑하는 밝은 아이</p>
+<p class="q">&quot;후훗, 우리 몽실이 털 만져 볼래? 간식도 있당!&quot;</p>
+<details><summary>상세 기록</summary>
+<p><b>외형</b> 연두 양갈래 · 동그란 연두 눈 · 교복 위 원예 앞치마</p><p><b>소환수</b> 몽실 · 하급 털뭉치 정령</p><p><b>소환수 모습</b> 솜사탕 같은 털뭉치, 단추 눈, 기분 따라 색이 바뀜</p><p><b>소환수 힘</b> 몸을 부풀려 쿠션·방패</p></details></div></article>
+<article class="ch" data-d="no" style="--c:#9a5ad8">
+<div class="ph"><img src="c06.jpg" alt="엘리제"><span class="tag">녹투르나</span></div>
+<div class="bd"><h3>엘리제<small>21세</small></h3>
+<p class="role">녹투르나 1학년</p><p class="ln">표정이 없고 소환수를 번호로 부르는 아이</p>
+<p class="q">&quot;7호, 출력 30. …확인.&quot;</p>
+<details><summary>상세 기록</summary>
+<p><b>외형</b> 흑회색 일자 단발 · 표정 없는 얼굴 · 은빛 사슬 팔찌</p><p><b>소환수</b> 7호 · 상급 쇠사슬 골렘</p><p><b>소환수 모습</b> 2m 쇠사슬 덩어리, 가슴에 7 문양</p><p><b>소환수 힘</b> 사슬로 묶기, 막아서기</p></details></div></article>
+<article class="ch" data-d="si" style="--c:#6fbf5a">
+<div class="ph"><img src="c07.jpg" alt="소피"><span class="tag">실베른</span></div>
+<div class="bd"><h3>소피<small>20세</small></h3>
+<p class="role">실베른 1학년</p><p class="ln">사람 많은 데서 숨는 수줍은 평민 장학생</p>
+<p class="q">&quot;저, 저기… 물 좀 드실래요?&quot;</p>
+<details><summary>상세 기록</summary>
+<p><b>외형</b> 물빛 긴 생머리 · 작은 키 · 푸른 리본 머리띠</p><p><b>소환수</b> 피피 · 중급 작은 운디네</p><p><b>소환수 모습</b> 손바닥만 한 물의 정령, 몸이 물로 된 소녀 모습으로 공중에 뜸</p><p><b>소환수 힘</b> 물방울 가두기, 상처를 낫게 하는 이슬</p></details></div></article>
+<article class="ch" data-d="ig" style="--c:#c8343f">
+<div class="ph"><img src="c08.jpg" alt="테오"><span class="tag">이그니스</span></div>
+<div class="bd"><h3>테오<small>21세</small></h3>
+<p class="role">이그니스 1학년</p><p class="ln">누구에게나 먼저 말 거는 호쾌한 동기</p>
+<p class="q">&quot;하하! 소환수도 밥 먹냐? 한 입 먹어 봐!&quot;</p>
+<details><summary>상세 기록</summary>
+<p><b>외형</b> 짙은 적갈색 짧은 머리 · 큰 키 · 넓은 어깨</p><p><b>소환수</b> 아쉬 · 상급 불꽃 늑대</p><p><b>소환수 모습</b> 사람 키를 훌쩍 넘는 거대한 불꽃 늑대 한 마리, 불꽃 같은 털</p><p><b>소환수 힘</b> 불꽃 질주</p></details></div></article>
+<article class="ch" data-d="se" style="--c:#4a6fd8">
+<div class="ph"><img src="c09.jpg" alt="율리안"><span class="tag">셀레네</span></div>
+<div class="bd"><h3>율리안<small>21세</small></h3>
+<p class="role">셀레네 1학년</p><p class="ln">차갑고 깍듯한 명문가 아들</p>
+<p class="q">&quot;그 계약서에는 서명이 빠졌습니다. …그렇습니까.&quot;</p>
+<details><summary>상세 기록</summary>
+<p><b>외형</b> 반듯한 남색 머리 · 은테 안경 · 흐트러짐 없는 교복</p><p><b>소환수</b> 서기 · 중급 문장 정령</p><p><b>소환수 모습</b> 공중에 뜬 깃펜, 허공에 잉크로 글씨를 씀</p><p><b>소환수 힘</b> 계약서 봉인, 문장 새기기</p></details></div></article>
+<article class="ch" data-d="no" style="--c:#9a5ad8">
+<div class="ph"><img src="c10.jpg" alt="비비안"><span class="tag">녹투르나</span></div>
+<div class="bd"><h3>비비안<small>22세</small></h3>
+<p class="role">녹투르나 3학년 · 학생회장</p><p class="ln">늘 완벽한 미소로 모든 일을 쥐고 있는 학생회장</p>
+<p class="q">&quot;그 건은 다음 회의 안건으로 올려 두었답니다♪&quot;</p>
+<details><summary>상세 기록</summary>
+<p><b>외형</b> 칠흑 긴 웨이브 머리 · 보랏빛 눈 · 학생회장 은사슬 휘장</p><p><b>소환수</b> 노와르 · 영웅급 요정 고양이 캐트 시</p><p><b>소환수 모습</b> 두 발로 서는 검은 고양이 요정, 가슴에 흰 무늬, 작은 왕관</p><p><b>소환수 힘</b> 그림자 속 순간 이동, 비밀 엿듣기</p></details></div></article>
+<article class="ch" data-d="ig" style="--c:#c8343f">
+<div class="ph"><img src="c11.jpg" alt="헤일리"><span class="tag">이그니스</span></div>
+<div class="bd"><h3>헤일리<small>21세</small></h3>
+<p class="role">이그니스 2학년 · 축제 위원장</p><p class="ln">어디서든 판을 벌이는 시끄러운 분위기 메이커</p>
+<p class="q">&quot;꼬맹이 소환수! 이번 축제 무대 네 거지롱~&quot;</p>
+<details><summary>상세 기록</summary>
+<p><b>외형</b> 붉은빛 섞인 금발 높은 포니테일 · 호박색 눈 · 교복 위 붉은 축제 완장</p><p><b>소환수</b> 루미 · 영웅급 새끼 불사조</p><p><b>소환수 모습</b> 병아리만 한 불새, 깃털 끝마다 불티</p><p><b>소환수 힘</b> 불꽃 깃털로 상처를 지져 막기, 재에서 되살아나기</p></details></div></article>
+<article class="ch" data-d="se" style="--c:#4a6fd8">
+<div class="ph"><img src="c12.jpg" alt="마르그리트"><span class="tag">셀레네</span></div>
+<div class="bd"><h3>마르그리트<small>22세</small></h3>
+<p class="role">셀레네 3학년 · 수석</p><p class="ln">흐트러짐 하나 없는 차가운 기사 아가씨</p>
+<p class="q">&quot;셀레네의 기품을 지키시오. 그리하오.&quot;</p>
+<details><summary>상세 기록</summary>
+<p><b>외형</b> 은빛 긴 머리 땋아 올림 · 하늘색 눈 · 은 박차 달린 승마 부츠</p><p><b>소환수</b> 에테르 · 상급 은빛 페가수스</p><p><b>소환수 모습</b> 날개 달린 은빛 말, 갈기에 별가루</p><p><b>소환수 힘</b> 하늘 돌진, 날개로 바람 막기</p></details></div></article>
+<article class="ch" data-d="si" style="--c:#6fbf5a">
+<div class="ph"><img src="c13.jpg" alt="노라"><span class="tag">실베른</span></div>
+<div class="bd"><h3>노라<small>21세</small></h3>
+<p class="role">실베른 2학년</p><p class="ln">어디서든 조는 느긋한 잠꾸러기</p>
+<p class="q">&quot;하암… 소환수도 낮잠 자아? 같이 자자아~&quot;</p>
+<details><summary>상세 기록</summary>
+<p><b>외형</b> 연보라 짧은 단발 · 졸린 금빛 눈 · 어깨에 두른 커다란 담요 숄</p><p><b>소환수</b> 말랑이 · 중급 슬라임</p><p><b>소환수 모습</b> 투명한 하늘색 젤리 공</p><p><b>소환수 힘</b> 삼킨 물건 보관·꺼내기, 둘로 갈라지기</p></details></div></article>
+<article class="ch" data-d="no" style="--c:#9a5ad8">
+<div class="ph"><img src="c14.jpg" alt="이자벨"><span class="tag">녹투르나</span></div>
+<div class="bd"><h3>이자벨<small>21세</small></h3>
+<p class="role">녹투르나 2학년 · 괴담부 부장</p><p class="ln">점과 괴담으로 사람을 겁주는 오싹한 선배</p>
+<p class="q">&quot;당신 꿈에… 처음 보는 거리가 보이네요…? …쉿.&quot;</p>
+<details><summary>상세 기록</summary>
+<p><b>외형</b> 검붉은 긴 머리 한쪽으로 늘어뜨림 · 회보라 눈 · 별자리 수놓은 망토</p><p><b>소환수</b> 모르페 · 상급 나이트메어</p><p><b>소환수 모습</b> 검은 불꽃 갈기의 말, 눈이 은빛으로 빛남</p><p><b>소환수 힘</b> 악몽 보여 주기·먹기, 그림자 위를 달리기</p></details></div></article>
+<article class="ch" data-d="ig" style="--c:#c8343f">
+<div class="ph"><img src="c15.jpg" alt="카이"><span class="tag">이그니스</span></div>
+<div class="bd"><h3>카이<small>22세</small></h3>
+<p class="role">이그니스 3학년 · 실전 순위 1위</p><p class="ln">말수 적고 날카로워 후배들이 무서워하는 실전 1위</p>
+<p class="q">&quot;비켜. 위험하다.&quot;</p>
+<details><summary>상세 기록</summary>
+<p><b>외형</b> 흑갈색 짧은 머리 · 날카로운 금빛 눈 · 비늘 무늬 가죽 장갑</p><p><b>소환수</b> 소르 · 상급 와이번</p><p><b>소환수 모습</b> 집채만 한 회색 비룡, 앞발이 날개</p><p><b>소환수 힘</b> 비행, 날갯짓으로 바람 칼날</p></details></div></article>
+<article class="ch" data-d="si" style="--c:#6fbf5a">
+<div class="ph"><img src="c16.jpg" alt="루시"><span class="tag">실베른</span></div>
+<div class="bd"><h3>루시<small>20세</small></h3>
+<p class="role">실베른 1학년</p><p class="ln">툭하면 넘어지고 비를 맞는데도 늘 웃는 밝은 아이</p>
+<p class="q">&quot;괜찮아요, 괜찮아요! 오늘은 세 번밖에 안 넘어졌어요!&quot;</p>
+<details><summary>상세 기록</summary>
+<p><b>외형</b> 크림빛 웨이브 단발 · 연둣빛 눈 · 네잎 머리핀</p><p><b>소환수</b> 덜컹 · 하급 미믹</p><p><b>소환수 모습</b> 품에 안을 만한 작은 보물상자, 이빨과 긴 혀</p><p><b>소환수 힘</b> 하루 한 번 주인의 불운을 먹어 주기</p></details></div></article>
+<article class="ch" data-d="se" style="--c:#4a6fd8">
+<div class="ph"><img src="c17.jpg" alt="에드윈"><span class="tag">셀레네</span></div>
+<div class="bd"><h3>에드윈<small>21세</small></h3>
+<p class="role">셀레네 2학년</p><p class="ln">손거울을 들고 다니는 자칭 &#x27;셀레네의 왕자&#x27;</p>
+<p class="q">&quot;오오, 나의 후배여! 오늘도 내가 눈부시지 않은가!&quot;</p>
+<details><summary>상세 기록</summary>
+<p><b>외형</b> 금빛 웨이브 앞머리를 쓸어 올림 · 청록 눈 · 셀레네 망토에 장미 브로치</p><p><b>소환수</b> 그리모 · 중급 가고일</p><p><b>소환수 모습</b> 사람 키 절반만 한 돌 날개 수호상, 낮에는 굳어 있음</p><p><b>소환수 힘</b> 돌 피부로 막기, 밤에만 날기</p></details></div></article>
+<article class="ch" data-d="st" style="--c:#c9a85a">
+<div class="ph"><img src="c18.jpg" alt="그레고르"><span class="tag">교수진</span></div>
+<div class="bd"><h3>그레고르<small>68세</small></h3>
+<p class="role">학장 · 녹투르나 출신</p><p class="ln">늘 조는 듯 느긋하게 웃는 노학장</p>
+<p class="q">&quot;음, 음. 오늘 별이 좋군요. 차 한 잔 하고 갑시다.&quot;</p>
+<details><summary>상세 기록</summary>
+<p><b>외형</b> 은발 긴 머리를 하나로 묶음 · 금빛 눈 · 금실 수놓은 학장 로브</p><p><b>소환수</b> 솔라리스 · 신화급 황금 고룡</p><p><b>소환수 모습</b> 학장실 지붕 위에 몸을 감고 있는 황금 비늘의 거대한 고룡</p><p><b>소환수 힘</b> 아카데미 결계 유지, 금빛 숨결</p></details></div></article>
+<article class="ch" data-d="st" style="--c:#c9a85a">
+<div class="ph"><img src="c19.jpg" alt="마델린"><span class="tag">교수진</span></div>
+<div class="bd"><h3>마델린<small>38세</small></h3>
+<p class="role">소환학 교수 · 계약 시험 담당 · 셀레네 담당</p><p class="ln">규정대로만 판정하는 냉정한 시험관</p>
+<p class="q">&quot;소환 시험은 내일 아침입니다. 이상.&quot;</p>
+<details><summary>상세 기록</summary>
+<p><b>외형</b> 남색 단정한 올림머리 · 은회색 눈 · 은 모래시계 목걸이</p><p><b>소환수</b> 루체 · 영웅급 유니콘</p><p><b>소환수 모습</b> 진줏빛 갈기와 은빛 뿔의 하얀 말</p><p><b>소환수 힘</b> 거짓 꿰뚫기, 상처·저주 정화</p></details></div></article>
+<article class="ch" data-d="st" style="--c:#c9a85a">
+<div class="ph"><img src="c20.jpg" alt="베르타"><span class="tag">교수진</span></div>
+<div class="bd"><h3>베르타<small>45세</small></h3>
+<p class="role">실전 교관 · 이그니스 담당 · 퇴역 기사</p><p class="ln">연습장 끝까지 들리게 호통치는 무서운 교관</p>
+<p class="q">&quot;대열 맞춰! 열 바퀴 더, 실시!&quot;</p>
+<details><summary>상세 기록</summary>
+<p><b>외형</b> 짙은 붉은색 짧은 머리 · 날카로운 회색 눈 · 은빛 견장 달린 교관 제복</p><p><b>소환수</b> 레르나 · 영웅급 히드라</p><p><b>소환수 모습</b> 머리 셋 달린 청록 비늘의 뱀용</p><p><b>소환수 힘</b> 독안개, 잘려도 다시 자라는 머리</p></details></div></article>
+<article class="ch" data-d="st" style="--c:#c9a85a">
+<div class="ph"><img src="c21.jpg" alt="미렐"><span class="tag">교수진</span></div>
+<div class="bd"><h3>미렐<small>52세</small></h3>
+<p class="role">약초학 교수 · 실베른 담당 · 온실 관리</p><p class="ln">독초를 맨손으로 만지는 엉뚱한 괴짜 교수</p>
+<p class="q">&quot;이 버섯은 먹으면 사흘 동안 웃는 버섯이거든요?&quot;</p>
+<details><summary>상세 기록</summary>
+<p><b>외형</b> 연초록 곱슬 긴 머리 · 꿀빛 눈 · 넓은 챙의 약초꾼 모자</p><p><b>소환수</b> 모스 · 상급 바실리스크</p><p><b>소환수 모습</b> 눈가리개를 한 은녹색 큰 뱀, 머리에 볏</p><p><b>소환수 힘</b> 돌로 굳히는 눈(봉인 중), 독 가려내기</p></details></div></article></div></section>
+<footer>아카데미 소환수로 소환당했다 · 젠잇 Gen it · 작가 한량이오<br>등장인물은 모두 20세 이상 성인입니다.</footer>
+<script>
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{
+document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x===b));
+const f=b.dataset.f;document.querySelectorAll('.ch').forEach(c=>c.classList.toggle('hide',f!=='all'&&c.dataset.d!==f));});
+</script>
+</body></html>
