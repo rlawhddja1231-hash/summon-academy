@@ -28,6 +28,7 @@ section{padding:90px 5vw;max-width:1280px;margin:0 auto}
 .sh .num{font-family:T,serif;color:var(--gold);font-size:14px;letter-spacing:.2em}
 .grid{display:grid;gap:18px}
 .w4{grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.wrow{grid-template-columns:repeat(4,1fr)}@media(max-width:960px){.wrow{grid-template-columns:repeat(2,1fr)}}@media(max-width:560px){.wrow{grid-template-columns:1fr}}
 .wc{background:var(--pan);border:1px solid var(--line);padding:24px;position:relative}
 .wc .no{font-family:T,serif;color:var(--gold);font-size:28px;opacity:.7}
 .wc h3{margin:6px 0 8px;font-size:20px}.wc p{margin:0;color:var(--dim);font-size:15px}
@@ -64,14 +65,10 @@ footer{text-align:center;padding:50px 5vw;color:var(--dim);font-size:14px;border
 <a class="btn" href="#world">세계관 보기</a><a class="btn" href="#people">인물 보기</a>
 </div></header>
 <section id="world"><div class="sh"><span class="num">01</span><h2>세계관</h2><p>소환사를 기르는 아카데미, 그리고 당신.</p></div>
-<div class="grid w4"><div class="wc"><span class="no">01</span><h3>소환된 그 밤</h3><p>두 달 동안 60번 실패한 몰락 귀족 로제타. 소환 시험 전날 밤, 61번째 마법진에서 마침내 나온 것이 바로 당신이다.</p></div>
+<div class="grid w4 wrow"><div class="wc"><span class="no">01</span><h3>소환된 그 밤</h3><p>두 달 동안 60번 실패한 몰락 귀족 로제타. 시험 전날 밤, 61번째 마법진에서 마침내 당신이 나왔다.</p></div>
 <div class="wc"><span class="no">02</span><h3>당신은 소환수</h3><p>모습·힘·등급은 당신이 정한다. 드래곤이든 고양이든, 하급이든 신화급이든. 사람이던 기억은 남아 있다.</p></div>
-<div class="wc"><span class="no">03</span><h3>말이 통하는 소환수</h3><p>사람 말을 하는 소환수는 당신뿐이다. 다른 소환수들과도 말이 통해서, 다들 제 주인 이야기를 떠벌린다.</p></div>
-<div class="wc"><span class="no">04</span><h3>소환 시험</h3><p>다음 날 아침, 마델린 교수의 시험. 측정석으로 등급을 재고 주인과 함께 과제를 해낸다. 떨어지면 계약이 끊기고 소환이 풀린다.</p></div>
-<div class="wc"><span class="no">05</span><h3>등급과 측정석</h3><p>하급 → 중급 → 상급 → 영웅급 → 신화급. 측정석은 회색·초록·파랑·보라·금빛으로 빛난다. 정하지 않으면 무지갯빛으로 깜빡이다 &#x27;측정 불가&#x27;.</p></div>
-<div class="wc"><span class="no">06</span><h3>계약 대련</h3><p>이긴 주인이 원하고, 소환수 본인이 받아들여야만 계약이 넘어가는 옛 규칙. 세실리아가 그 틈을 노린다.</p></div>
-<div class="wc"><span class="no">07</span><h3>학기 행사</h3><p>7일차 기숙사 서열전 → 14일차 별빛 축제 → 21일차 학기말 실전 평가. 다가오면 인물들이 먼저 알려 준다.</p></div>
-<div class="wc"><span class="no">08</span><h3>엔딩 없음</h3><p>시험이 끝나도 아카데미 생활과 관계는 계속 이어진다.</p></div></div></section>
+<div class="wc"><span class="no">03</span><h3>소환 시험과 등급</h3><p>다음 날 아침 마델린 교수의 시험. 측정석이 하급부터 신화급까지 등급을 잰다. 떨어지면 계약이 끊긴다.</p></div>
+<div class="wc"><span class="no">04</span><h3>계약 대련</h3><p>이긴 주인이 원하고 소환수가 받아들이면 계약이 넘어간다. 서열전·별빛 축제·실전 평가마다 누군가 당신을 노린다.</p></div></div></section>
 <section id="dorms"><div class="sh"><span class="num">02</span><h2>네 기숙사</h2><p>학생은 넷 가운데 하나에 속하고, 학기마다 순위를 다툰다.</p></div>
 <div class="grid w4"><div class="dc" style="--c:#c8343f"><div class="crest"></div><h3>이그니스</h3>
 <p class="meta">진홍 · 불꽃 늑대 · 피로 맺는 계약</p><p>실전과 축제를 좋아하는 시끄러운 기숙사.</p>
